@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "title": {
+      "fr": "Dr. Chemam Zouhir — Dermatologue à Guelma | Laser & Esthétique",
+      "ar": "الدكتور شمام زهير — طبيب أمراض جلدية بقالمة | الليزر والتجميل"
+    },
+    "description": {
+      "fr": "Cabinet du Dr. Chemam Zouhir, dermatologue-vénéréologue à Guelma : dermatologie médicale, épilation laser, laser CO2, détatouage, électrolyse, LED Tri-Wing et soins esthétiques. Demandez un rendez-vous.",
+      "ar": "عيادة الدكتور شمام زهير، طبيب أخصائي في الأمراض الجلدية والتناسلية بقالمة: طب الجلد الطبي، إزالة الشعر بالليزر، ليزر CO2، إزالة الوشم، التحليل الكهربائي، LED Tri-Wing والعناية التجميلية. اطلب موعداً."
+    },
+    "keywords": "dermatologue Guelma, Dr Chemam Zouhir, épilation laser Guelma, laser CO2, détatouage laser, électrolyse, LED Tri-Wing, dermatologie esthétique, طبيب جلدية قالمة, شمام زهير",
+    "ogImage": "images/stock/consultation.jpg"
+  },
+  "brand": {
+    "name": "Dr. Chemam Zouhir",
+    "nameAr": "الدكتور شمام زهير",
+    "shortName": "Dr. Chemam Zouhir",
+    "logo": "images/client/logo.png",
+    "logoAlt": {
+      "fr": "Logo du cabinet du Dr. Chemam Zouhir — Dermatologie, Laser, Esthétique, Guelma",
+      "ar": "شعار عيادة الدكتور شمام زهير — الأمراض الجلدية، الليزر، التجميل، قالمة"
+    },
+    "specialty": {
+      "fr": "Dermatologie & Vénéréologie",
+      "ar": "الأمراض الجلدية والتناسلية"
+    }
+  },
+  "contact": {
+    "phonePrimary": "0657 87 24 25",
+    "phonePrimaryTel": "+213657872425",
+    "phones": ["0550 10 45 48", "0797 11 37 77"],
+    "landline": "044 46 73 97",
+    "landlineTel": "+21344467397",
+    "email": "chemamzouhir@yahoo.com",
+    "address": {
+      "fr": "Boulevard Souidani Boudjemaa, Guelma 24000, Algérie",
+      "ar": "شارع سويداني بوجمعة، قالمة 24000، الجزائر"
+    },
+    "addressNote": {
+      "fr": "Emplacement exact (numéro, entrée) à confirmer avec le cabinet.",
+      "ar": "الموقع الدقيق (الرقم والمدخل) يُرجى تأكيده مع العيادة."
+    },
+    "mapsLink": "https://www.google.com/maps/search/?api=1&query=Boulevard%20Souidani%20Boudjemaa%2C%20Guelma%2C%20Alg%C3%A9rie",
+    "mapsEmbed": "https://www.google.com/maps?q=Boulevard%20Souidani%20Boudjemaa%2C%20Guelma%2C%20Alg%C3%A9rie&z=15&output=embed",
+    "facebook": "https://www.facebook.com/profile.php?id=61589289042601",
+    "instagram": "https://www.instagram.com/dr.chemamzouhir_dermatologue/",
+    "whatsapp": "https://wa.me/213657872425",
+    "whatsappNumber": "+213657872425"
+  },
+  "ui": {
+    "skipToContent": { "fr": "Aller au contenu", "ar": "الانتقال إلى المحتوى" },
+    "menu": { "fr": "Menu", "ar": "القائمة" },
+    "langSwitchLabel": { "fr": "Choisir la langue", "ar": "اختر اللغة" },
+    "langCurrent": { "fr": "Français", "ar": "العربية" },
+    "langOther": { "fr": "العربية", "ar": "Français" },
+    "langOtherShort": { "fr": "ع", "ar": "FR" },
+    "bookCta": { "fr": "Demander un rendez-vous", "ar": "طلب موعد" },
+    "bookShort": { "fr": "Rendez-vous", "ar": "موعد" },
+    "callCta": { "fr": "Appeler le cabinet", "ar": "الاتصال بالعيادة" },
+    "discover": { "fr": "Découvrir", "ar": "اكتشف" },
+    "learnMore": { "fr": "Prendre rendez-vous", "ar": "احجز موعداً" },
+    "illustration": { "fr": "Photo d'illustration", "ar": "صورة توضيحية" },
+    "skip": { "fr": "Aller au contenu principal", "ar": "الانتقال إلى المحتوى الرئيسي" }
+  },
+  "nav": [
+    { "id": "accueil", "label": { "fr": "Accueil", "ar": "الرئيسية" } },
+    { "id": "medical", "label": { "fr": "Médicale", "ar": "الطبّي" } },
+    { "id": "laser", "label": { "fr": "Laser", "ar": "الليزر" } },
+    { "id": "esthetique", "label": { "fr": "Esthétique", "ar": "التجميل" } },
+    { "id": "docteur", "label": { "fr": "Le docteur", "ar": "الطبيب" } },
+    { "id": "contact", "label": { "fr": "Contact", "ar": "اتصل بنا" } }
+  ],
+  "hero": {
+    "eyebrow": { "fr": "Dermatologie · Laser · Esthétique — Guelma", "ar": "طب الجلد · الليزر · التجميل — قالمة" },
+    "title": { "fr": "Dr. Chemam Zouhir", "ar": "الدكتور شمام زهير" },
+    "subtitle": { "fr": "Dermatologue-Vénéréologue", "ar": "طبيب أخصائي في الأمراض الجلدية والتناسلية" },
+    "lead": {
+      "fr": "Un cabinet à Guelma dédié à la santé de votre peau : consultations de dermatologie médicale, traitements laser et soins esthétiques encadrés par un médecin.",
+      "ar": "عيادة بقالمة مكرّسة لصحة بشرتك: استشارات في طب الجلد الطبي، علاجات بالليزر وعناية تجميلية تحت إشراف طبي."
+    },
+    "badges": {
+      "fr": ["Maître assistant en dermatologie-vénéréologie", "Laser & médecine esthétique", "Consultations en arabe et en français"],
+      "ar": ["أستاذ مساعد في الأمراض الجلدية والتناسلية", "الليزر والطب التجميلي", "استشارات بالعربية والفرنسية"]
+    },
+    "image": "images/stock/consultation.jpg",
+    "imageAlt": {
+      "fr": "Illustration d'une consultation médicale dans un cabinet",
+      "ar": "صورة توضيحية لاستشارة طبية داخل عيادة"
+    },
+    "floatTitle": { "fr": "Prendre rendez-vous", "ar": "احجز موعداً" },
+    "floatText": { "fr": "Par téléphone, WhatsApp ou formulaire en ligne", "ar": "عبر الهاتف أو واتساب أو النموذج الإلكتروني" }
+  },
+  "pillars": {
+    "eyebrow": { "fr": "Nos trois pôles de soins", "ar": "أقطاب العلاج الثلاثة" },
+    "title": { "fr": "Une prise en charge claire, selon votre besoin", "ar": "تكفّل واضح حسب حاجتك" },
+    "intro": {
+      "fr": "Le cabinet réunit trois activités complémentaires. Choisissez le pôle qui correspond à votre situation : le médecin vous orientera ensuite vers la prise en charge adaptée.",
+      "ar": "تجمع العيادة ثلاثة أنشطة متكاملة. اختر القطب الذي يناسب حالتك، وسيوجّهك الطبيب بعد ذلك إلى العناية المناسبة."
+    },
+    "items": [
+      {
+        "num": "01",
+        "icon": "stethoscope",
+        "title": { "fr": "Dermatologie médicale", "ar": "طب الجلد الطبي" },
+        "text": {
+          "fr": "Diagnostic et traitement des maladies de la peau, des cheveux et des ongles, pour adultes et enfants.",
+          "ar": "تشخيص وعلاج أمراض الجلد والشعر والأظافر لدى البالغين والأطفال."
+        },
+        "link": "#medical"
+      },
+      {
+        "num": "02",
+        "icon": "laser",
+        "title": { "fr": "Traitements laser & technologies", "ar": "علاجات الليزر والتقنيات" },
+        "text": {
+          "fr": "Épilation laser, détatouage, électrolyse, laser CO2 et photobiomodulation LED, toujours après évaluation médicale.",
+          "ar": "إزالة الشعر بالليزر، إزالة الوشم، التحليل الكهربائي، ليزر CO2 والعلاج الضوئي LED، دائماً بعد تقييم طبي."
+        },
+        "link": "#laser"
+      },
+      {
+        "num": "03",
+        "icon": "sparkle",
+        "title": { "fr": "Dermatologie esthétique", "ar": "طب الجلد التجميلي" },
+        "text": {
+          "fr": "Soins de la peau, éclat et rajeunissement, actes esthétiques encadrés médicalement.",
+          "ar": "العناية بالبشرة، النضارة والتجديد، وإجراءات تجميلية تحت إشراف طبي."
+        },
+        "link": "#esthetique"
+      }
+    ]
+  },
+  "medical": {
+    "eyebrow": { "fr": "Pôle 01 — Dermatologie médicale", "ar": "القطب 01 — طب الجلد الطبي" },
+    "title": { "fr": "Comprendre et traiter les affections de la peau", "ar": "فهم أمراض الجلد وعلاجها" },
+    "intro": {
+      "fr": "La consultation de dermatologie médicale permet d'établir un diagnostic précis et de proposer un traitement adapté à chaque patient, adulte ou enfant.",
+      "ar": "تتيح استشارة طب الجلد الطبي وضع تشخيص دقيق واقتراح علاج ملائم لكل مريض، بالغاً كان أو طفلاً."
+    },
+    "servicesTitle": { "fr": "Motifs de consultation", "ar": "أسباب الاستشارة" },
+    "services": [
+      {
+        "icon": "stethoscope",
+        "title": { "fr": "Dermatologie générale", "ar": "طب الجلد العام" },
+        "text": { "fr": "Consultation et suivi des affections courantes de la peau.", "ar": "استشارة ومتابعة أمراض الجلد الشائعة." }
+      },
+      {
+        "icon": "dermoscope",
+        "title": { "fr": "Maladies de la peau", "ar": "أمراض الجلد" },
+        "text": { "fr": "Diagnostic et traitement des maladies cutanées.", "ar": "تشخيص وعلاج الأمراض الجلدية." }
+      },
+      {
+        "icon": "shield",
+        "title": { "fr": "Allergies cutanées", "ar": "الحساسية الجلدية" },
+        "text": { "fr": "Évaluation des réactions allergiques et des irritations de la peau.", "ar": "تقييم التفاعلات التحسسية وتهيّجات الجلد." }
+      },
+      {
+        "icon": "child",
+        "title": { "fr": "Dermatologie pédiatrique", "ar": "طب جلد الأطفال" },
+        "text": { "fr": "Soins dermatologiques adaptés aux enfants et aux nourrissons.", "ar": "عناية جلدية ملائمة للأطفال والرضّع." }
+      },
+      {
+        "icon": "adult",
+        "title": { "fr": "Dermatologie adulte", "ar": "طب جلد البالغين" },
+        "text": { "fr": "Prise en charge des affections cutanées de l'adulte.", "ar": "التكفّل بأمراض الجلد لدى البالغين." }
+      },
+      {
+        "icon": "venereology",
+        "title": { "fr": "Dermatologie-vénéréologie", "ar": "الأمراض الجلدية والتناسلية" },
+        "text": { "fr": "Consultations et prise en charge en dermatologie-vénéréologie, dans un cadre confidentiel.", "ar": "استشارات ومتابعة في مجال الأمراض الجلدية والتناسلية بسرية تامة." }
+      },
+      {
+        "icon": "hair",
+        "title": { "fr": "Cuir chevelu et cheveux", "ar": "فروة الرأس والشعر" },
+        "text": { "fr": "Chute de cheveux, pellicules et affections du cuir chevelu.", "ar": "تساقط الشعر، القشرة وأمراض فروة الرأس." }
+      },
+      {
+        "icon": "nail",
+        "title": { "fr": "Ongles", "ar": "الأظافر" },
+        "text": { "fr": "Diagnostic et traitement des affections des ongles.", "ar": "تشخيص وعلاج أمراض الأظافر." }
+      },
+      {
+        "icon": "dermoscope",
+        "title": { "fr": "Dermoscopie", "ar": "التنظير الجلدي (Dermoscopie)" },
+        "text": { "fr": "Examen rapproché des lésions cutanées pour guider le diagnostic.", "ar": "فحص دقيق للآفات الجلدية للمساعدة على التشخيص." }
+      },
+      {
+        "icon": "skin",
+        "title": { "fr": "Examen de la peau", "ar": "فحص الجلد" },
+        "text": { "fr": "Examen clinique complet et orientation thérapeutique.", "ar": "فحص سريري شامل وتوجيه علاجي." }
+      }
+    ],
+    "procedures": {
+      "title": { "fr": "Actes de dermatologie", "ar": "إجراءات طب الجلد" },
+      "intro": {
+        "fr": "Certains actes sont réalisés au cabinet après examen clinique. Ils ne sont proposés que lorsque l'indication médicale le justifie.",
+        "ar": "تُنجَز بعض الإجراءات بالعيادة بعد الفحص السريري، ولا تُقترح إلا عندما يستدعي ذلك المؤشر الطبي."
+      },
+      "items": [
+        {
+          "title": { "fr": "Chirurgie dermatologique", "ar": "جراحة الجلد" },
+          "text": { "fr": "Actes chirurgicaux sur la peau, décidés après évaluation médicale.", "ar": "إجراءات جراحية على الجلد تُقرَّر بعد التقييم الطبي." }
+        },
+        {
+          "title": { "fr": "Kystes cutanés", "ar": "الأكياس الجلدية" },
+          "text": { "fr": "Ablation de certains kystes lorsque l'indication le justifie.", "ar": "إزالة بعض الأكياس عندما يستدعي ذلك المؤشر الطبي." }
+        },
+        {
+          "title": { "fr": "Excroissances cutanées", "ar": "النموّات الجلدية" },
+          "text": { "fr": "Ablation de lésions bénignes de type acrochordons (skin tags) ou excroissances, selon évaluation.", "ar": "إزالة آفات حميدة كالزوائد الجلدية أو النموّات، حسب التقييم." }
+        },
+        {
+          "title": { "fr": "Biopsies et prélèvements", "ar": "الخزعات وأخذ العينات" },
+          "text": { "fr": "Prélèvements cutanés à visée diagnostique, réalisés par le médecin.", "ar": "أخذ عيّنات جلدية لأغراض التشخيص يقوم بها الطبيب." }
+        }
+      ],
+      "note": {
+        "fr": "Aucune intervention n'est pratiquée sans examen médical préalable : chaque acte est discuté en consultation.",
+        "ar": "لا يُجرى أي تدخّل دون فحص طبي مسبق: يُناقش كل إجراء أثناء الاستشارة."
+      }
+    }
+  },
+  "laser": {
+    "eyebrow": { "fr": "Pôle 02 — Laser & technologies", "ar": "القطب 02 — الليزر والتقنيات" },
+    "title": { "fr": "Des technologies au service d'un projet médical", "ar": "تقنيات في خدمة مشروع طبي" },
+    "intro": {
+      "fr": "Chaque technologie répond à des indications précises. Une consultation médicale préalable permet de vérifier si elle vous convient et d'écarter les contre-indications.",
+      "ar": "تستجيب كل تقنية لمؤشرات محددة. تتيح الاستشارة الطبية المسبقة التحقق من ملاءمتها لك واستبعاد موانع الاستعمال."
+    },
+    "labels": {
+      "what": { "fr": "Ce que c'est", "ar": "ما هي" },
+      "purpose": { "fr": "À quoi ça sert", "ar": "الهدف منها" },
+      "concerns": { "fr": "Peut concerner", "ar": "قد تناسب" },
+      "consultTag": { "fr": "Consultation médicale requise", "ar": "تتطلب استشارة طبية" }
+    },
+    "technologies": [
+      {
+        "id": "epilation-laser",
+        "icon": "laser",
+        "image": "images/stock/laser-treatment.jpg",
+        "imageAlt": { "fr": "Illustration d'une séance de traitement au laser sur un bras", "ar": "صورة توضيحية لجلسة علاج بالليزر على الذراع" },
+        "featured": true,
+        "name": { "fr": "Épilation laser", "ar": "إزالة الشعر بالليزر" },
+        "what": {
+          "fr": "Technique utilisée pour réduire durablement la pilosité indésirable sur différentes zones du corps ou du visage.",
+          "ar": "تقنية تُستخدم لتقليل الشعر غير المرغوب فيه بشكل دائم في مناطق مختلفة من الجسم أو الوجه."
+        },
+        "purpose": {
+          "fr": "Réduire la densité et la repousse des poils.",
+          "ar": "تقليل كثافة الشعر وإنباته من جديد."
+        },
+        "concerns": {
+          "fr": ["Pilosité indésirable (visage, aisselles, jambes, maillot…)", "Poils incarnés ou folliculites à répétition", "Confort et esthétique de la peau"],
+          "ar": ["الشعر غير المرغوب فيه (الوجه، الإبطين، الساقين، منطقة البكيني…)", "الشعر الناشب أو التهابات الجريبات المتكررة", "راحة البشرة ومظهرها الجمالي"]
+        },
+        "consultation": {
+          "fr": "Obligatoire avant la première séance : la peau, la zone à traiter et vos antécédents sont évalués.",
+          "ar": "إلزامية قبل الجلسة الأولى: يتم تقييم البشرة والمنطقة المستهدفة وسوابقك الطبية."
+        }
+      },
+      {
+        "id": "laser-co2",
+        "icon": "device",
+        "image": "images/stock/laser-device.jpg",
+        "imageAlt": { "fr": "Illustration d'un embout de dispositif médical appliqué sur la peau", "ar": "صورة توضيحية لرأس جهاز طبي يُطبَّق على البشرة" },
+        "featured": false,
+        "name": { "fr": "Laser CO2", "ar": "ليزر CO2" },
+        "what": {
+          "fr": "Laser utilisé en dermatologie pour des applications ciblées sur la peau, selon l'appareil et les indications disponibles au cabinet.",
+          "ar": "ليزر يُستخدم في طب الجلد لتطبيقات محددة على البشرة، حسب الجهاز والمؤشرات المتوفرة بالعيادة."
+        },
+        "purpose": {
+          "fr": "Répondre à certaines indications dermatologiques précises, après diagnostic.",
+          "ar": "معالجة بعض الحالات الجلدية المحددة، بعد التشخيص."
+        },
+        "concerns": {
+          "fr": ["Indications à déterminer par le médecin lors de l'examen", "Le type exact d'appareil et les indications proposées sont confirmés au cabinet"],
+          "ar": ["مؤشرات يحددها الطبيب أثناء الفحص", "يُؤكَّد نوع الجهاز بدقة والمؤشرات المقترحة بالعيادة"]
+        },
+        "consultation": {
+          "fr": "Obligatoire. L'indication, le nombre de séances et les précautions sont définis en consultation.",
+          "ar": "إلزامية. يُحدَّد المؤشر وعدد الجلسات والاحتياطات أثناء الاستشارة."
+        }
+      },
+      {
+        "id": "detatouage",
+        "icon": "tattoo",
+        "image": "images/stock/tattoo-removal.jpg",
+        "imageAlt": { "fr": "Illustration d'un bras tatoué", "ar": "صورة توضيحية لذراع عليها وشم" },
+        "featured": false,
+        "name": { "fr": "Détatouage au laser", "ar": "إزالة الوشم بالليزر" },
+        "what": {
+          "fr": "Technique laser visant à atténuer ou faire disparaître un tatouage, progressivement et sur plusieurs séances.",
+          "ar": "تقنية ليزر تهدف إلى تفتيح الوشم أو إزالته تدريجياً وعلى عدة جلسات."
+        },
+        "purpose": {
+          "fr": "Fragiliser les pigments du tatouage pour que l'organisme les élimine peu à peu.",
+          "ar": "إضعاف أصباغ الوشم لتتخلص منها العضوية شيئاً فشيئاً."
+        },
+        "concerns": {
+          "fr": ["Tatouage ancien ou récent à faire retirer", "Tatouage devenu gênant (professionnel, esthétique, personnel)", "Évaluation préalable de la couleur et de la zone"],
+          "ar": ["وشم قديم أو حديث ترغب في إزالته", "وشم أصبح مزعجاً (مهني، جمالي، شخصي)", "تقييم مسبق للون والمنطقة"]
+        },
+        "consultation": {
+          "fr": "Obligatoire : le médecin évalue le tatouage et vous explique le nombre prévisible de séances et les suites.",
+          "ar": "إلزامية: يقيّم الطبيب الوشم ويشرح لك العدد المتوقع للجلسات وما بعدها."
+        }
+      },
+      {
+        "id": "electrolyse",
+        "icon": "zap",
+        "image": "images/stock/electrolysis.jpg",
+        "imageAlt": { "fr": "Illustration d'un soin ciblé de la peau", "ar": "صورة توضيحية لعناية موجّهة بالبشرة" },
+        "featured": false,
+        "name": { "fr": "Électrolyse", "ar": "التحليل الكهربائي (Électrolyse)" },
+        "what": {
+          "fr": "Méthode d'épilation qui traite le poil individuellement par un courant électrique très fin, adaptée à certaines zones et à certains types de poils.",
+          "ar": "طريقة لإزالة الشعر تعالج كل شعرة على حدة بواسطة تيار كهربائي دقيق، وتناسب مناطق وأنواعاً معينة من الشعر."
+        },
+        "purpose": {
+          "fr": "Détruire le follicule pileux de façon ciblée.",
+          "ar": "تدمير جريب الشعرة بشكل موجّه."
+        },
+        "concerns": {
+          "fr": ["Poils fins ou clairs, souvent moins sensibles au laser", "Zones limitées du visage ou du corps", "Repousse après d'autres méthodes d'épilation"],
+          "ar": ["الشعر الرقيق أو الفاتح الذي غالباً ما يستجيب أقل للليزر", "مناطق محدودة من الوجه أو الجسم", "إعادة النمو بعد طرق إزالة أخرى"]
+        },
+        "consultation": {
+          "fr": "Obligatoire : le médecin vérifie que la zone et le type de poil sont adaptés à cette méthode.",
+          "ar": "إلزامية: يتحقق الطبيب من ملاءمة المنطقة ونوع الشعر لهذه الطريقة."
+        }
+      },
+      {
+        "id": "led-tri-wing",
+        "icon": "led",
+        "image": "images/stock/led-treatment.jpg",
+        "imageAlt": { "fr": "Illustration d'une femme recevant un soin du visage", "ar": "صورة توضيحية لامرأة تتلقى عناية بالوجه" },
+        "featured": false,
+        "name": { "fr": "Photobiomodulation LED Tri-Wing", "ar": "العلاج الضوئي LED Tri-Wing" },
+        "what": {
+          "fr": "Dispositif de photobiomodulation par LED (technologie Tri-Wing) qui expose la peau à différentes longueurs d'onde lumineuses.",
+          "ar": "جهاز للعلاج الضوئي بتقنية LED (تقنية Tri-Wing) يعرّض البشرة لأطوال موجية ضوئية مختلفة."
+        },
+        "purpose": {
+          "fr": "Accompagner la qualité de la peau et le confort cutané, selon les indications du médecin.",
+          "ar": "المساهمة في تحسين جودة البشرة وراحتها، حسب توجيهات الطبيب."
+        },
+        "concerns": {
+          "fr": ["Éclat et qualité générale de la peau", "Peau sensible ou inconfort cutané", "Soin d'accompagnement après certains actes"],
+          "ar": ["نضارة البشرة وجودتها العامة", "البشرة الحساسة أو عدم الارتياح الجلدي", "عناية مساعدة بعد بعض الإجراءات"]
+        },
+        "consultation": {
+          "fr": "Recommandée avant toute séance afin de définir le protocole adapté à votre peau.",
+          "ar": "يُنصح بها قبل أي جلسة لتحديد البروتوكول الملائم لبشرتك."
+        }
+      }
+    ],
+    "note": {
+      "fr": "Les technologies et appareils effectivement disponibles au cabinet sont confirmés lors de la consultation. Aucun résultat n'est garanti : la réponse au traitement varie selon les personnes.",
+      "ar": "تُؤكَّد التقنيات والأجهزة المتوفرة فعلياً بالعيادة أثناء الاستشارة. لا نضمن أي نتيجة: تختلف الاستجابة للعلاج من شخص لآخر."
+    }
+  },
+  "aesthetic": {
+    "eyebrow": { "fr": "Pôle 03 — Dermatologie esthétique", "ar": "القطب 03 — طب الجلد التجميلي" },
+    "title": { "fr": "Prendre soin de sa peau, sous supervision médicale", "ar": "العناية ببشرتك تحت إشراف طبي" },
+    "intro": {
+      "fr": "Les soins esthétiques du cabinet s'inscrivent dans une démarche médicale : ils sont proposés après examen de la peau et dans le respect de ses besoins réels.",
+      "ar": "تندرج العنايات التجميلية بالعيادة في مقاربة طبية: تُقترح بعد فحص البشرة ووفقاً لاحتياجاتها الحقيقية."
+    },
+    "image": "images/stock/facial-treatment.jpg",
+    "imageAlt": { "fr": "Illustration d'un soin du visage en cabinet", "ar": "صورة توضيحية لعناية بالوجه داخل عيادة" },
+    "services": [
+      {
+        "icon": "skin",
+        "title": { "fr": "Soins de la peau", "ar": "العناية بالبشرة" },
+        "text": { "fr": "Nettoyage, hydratation et soins adaptés à votre type de peau.", "ar": "تنظيف وترطيب وعناية ملائمة لنوع بشرتك." }
+      },
+      {
+        "icon": "sparkle",
+        "title": { "fr": "Éclat et rajeunissement", "ar": "النضارة والتجديد" },
+        "text": { "fr": "Soins visant à raviver l'éclat et l'aspect général de la peau.", "ar": "عنايات تهدف إلى استعادة نضارة البشرة ومظهرها العام." }
+      },
+      {
+        "icon": "shield",
+        "title": { "fr": "Actes esthétiques encadrés", "ar": "إجراءات تجميلية تحت إشراف طبي" },
+        "text": { "fr": "Petits actes esthétiques réalisés sous supervision médicale, après évaluation.", "ar": "إجراءات تجميلية بسيطة تُنجَز تحت إشراف طبي بعد التقييم." }
+      },
+      {
+        "icon": "heart",
+        "title": { "fr": "Autres prestations", "ar": "خدمات أخرى" },
+        "text": { "fr": "D'autres soins esthétiques sont proposés selon les indications du médecin.", "ar": "تُقترح عنايات تجميلية أخرى حسب توجيهات الطبيب." }
+      }
+    ],
+    "note": {
+      "fr": "Le cabinet évoque publiquement la cryothérapie, les peelings, les skinboosters et le Sculptra. Ces prestations sont à confirmer avec le médecin, qui seul détermine ce qui vous convient.",
+      "ar": "تذكر العيادة علناً العلاج بالتبريد (cryothérapie)، التقشير (peelings)، السكينبوستر (skinboosters) والسكولپترا (Sculptra). تُؤكَّد هذه الخدمات مع الطبيب الذي يحدد وحده ما يناسبك."
+    }
+  },
+  "doctor": {
+    "eyebrow": { "fr": "Le docteur", "ar": "الطبيب" },
+    "title": { "fr": "Dr. Chemam Zouhir", "ar": "الدكتور شمام زهير" },
+    "subtitle": { "fr": "Dermatologue-Vénéréologue à Guelma", "ar": "طبيب أخصائي في الأمراض الجلدية والتناسلية بقالمة" },
+    "paragraphs": [
+      {
+        "fr": "Le Dr Chemam Zouhir exerce la dermatologie et la vénéréologie à Guelma. Il y consacre son activité à la dermatologie médicale, aux technologies laser et à la dermatologie esthétique.",
+        "ar": "يمارس الدكتور شمام زهير طب الأمراض الجلدية والتناسلية بقالمة، حيث يكرّس نشاطه لطب الجلد الطبي وتقنيات الليزر وطب الجلد التجميلي."
+      },
+      {
+        "fr": "Sa présentation publique le décrit comme maître assistant en dermatologie-vénéréologie, avec une activité orientée vers le laser et la médecine esthétique. Le cabinet accueille les patients arabophones et francophones.",
+        "ar": "يُعرَّف في صفحته العمومية بأنه أستاذ مساعد في الأمراض الجلدية والتناسلية، بنشاط موجّه نحو الليزر والطب التجميلي. تستقبل العيادة المرضى الناطقين بالعربية والفرنسية."
+      }
+    ],
+    "facts": [
+      { "label": { "fr": "Spécialité", "ar": "التخصص" }, "value": { "fr": "Dermatologie et Vénéréologie", "ar": "الأمراض الجلدية والتناسلية" } },
+      { "label": { "fr": "Pratiques", "ar": "المجالات" }, "value": { "fr": "Laser et médecine esthétique", "ar": "الليزر والطب التجميلي" } },
+      { "label": { "fr": "Langues", "ar": "اللغات" }, "value": { "fr": "Arabe, Français", "ar": "العربية، الفرنسية" } },
+      { "label": { "fr": "Lieu", "ar": "المكان" }, "value": { "fr": "Boulevard Souidani Boudjemaa, Guelma", "ar": "شارع سويداني بوجمعة، قالمة" } }
+    ],
+    "note": {
+      "fr": "Pour toute question sur son parcours et ses diplômes, contactez directement le cabinet.",
+      "ar": "لأي سؤال حول مساره وشهاداته، تواصلوا مباشرة مع العيادة."
+    }
+  },
+  "appointment": {
+    "eyebrow": { "fr": "Rendez-vous", "ar": "الموعد" },
+    "title": { "fr": "Demander un rendez-vous", "ar": "طلب موعد" },
+    "intro": {
+      "fr": "Remplissez ce formulaire : votre demande est transmise au cabinet, qui vous contacte pour confirmer la disponibilité.",
+      "ar": "املأ هذا النموذج: يُرسَل طلبك إلى العيادة التي ستتصل بك لتأكيد التوفر."
+    },
+    "notice": {
+      "fr": "Il s'agit d'une demande de rendez-vous, pas d'une réservation confirmée. Le créneau est confirmé par le cabinet. Merci de ne pas indiquer d'informations médicales sensibles.",
+      "ar": "هذا طلب موعد وليس حجزاً مؤكداً؛ فالعيادة هي التي تؤكّد الموعد. يُرجى عدم تدوين معلومات طبية حساسة."
+    },
+    "fields": {
+      "name": { "fr": "Nom complet", "ar": "الاسم الكامل" },
+      "namePh": { "fr": "Votre nom et prénom", "ar": "اسمك ولقبك" },
+      "phone": { "fr": "Numéro de téléphone", "ar": "رقم الهاتف" },
+      "phonePh": { "fr": "Ex. 06 00 00 00 00", "ar": "مثال: 0600000000" },
+      "service": { "fr": "Spécialité ou service souhaité", "ar": "التخصص أو الخدمة المطلوبة" },
+      "servicePh": { "fr": "Choisissez un service", "ar": "اختر خدمة" },
+      "date": { "fr": "Date souhaitée", "ar": "التاريخ المفضل" },
+      "moment": { "fr": "Moment préféré", "ar": "الوقت المفضل" },
+      "momentPh": { "fr": "Indifférent", "ar": "لا يهم" },
+      "moments": {
+        "fr": ["Matin", "Après-midi", "Indifférent"],
+        "ar": ["صباحاً", "بعد الزوال", "لا يهم"]
+      },
+      "message": { "fr": "Message (facultatif)", "ar": "رسالة (اختياري)" },
+      "messagePh": { "fr": "Précisez votre demande en quelques mots, sans informations médicales sensibles.", "ar": "وضّح طلبك في بضع كلمات، دون معلومات طبية حساسة." }
+    },
+    "serviceOptions": [
+      { "fr": "Consultation de dermatologie médicale", "ar": "استشارة طب جلد طبي" },
+      { "fr": "Dermatologie pédiatrique", "ar": "طب جلد الأطفال" },
+      { "fr": "Chute de cheveux / cuir chevelu", "ar": "تساقط الشعر / فروة الرأس" },
+      { "fr": "Problème d'ongles", "ar": "مشكل في الأظافر" },
+      { "fr": "Dermoscopie / examen de la peau", "ar": "تنظير جلدي / فحص الجلد" },
+      { "fr": "Épilation laser", "ar": "إزالة الشعر بالليزر" },
+      { "fr": "Laser CO2", "ar": "ليزر CO2" },
+      { "fr": "Détatouage au laser", "ar": "إزالة الوشم بالليزر" },
+      { "fr": "Électrolyse", "ar": "التحليل الكهربائي" },
+      { "fr": "LED Tri-Wing (photobiomodulation)", "ar": "LED Tri-Wing (العلاج الضوئي)" },
+      { "fr": "Soin esthétique / soin de la peau", "ar": "عناية تجميلية / العناية بالبشرة" },
+      { "fr": "Je ne sais pas encore", "ar": "لا أعرف بعد" }
+    ],
+    "submit": { "fr": "Envoyer ma demande", "ar": "إرسال طلبي" },
+    "sendWhatsapp": { "fr": "Envoyer par WhatsApp", "ar": "الإرسال عبر واتساب" },
+    "sendEmail": { "fr": "Envoyer par e-mail", "ar": "الإرسال عبر البريد الإلكتروني" },
+    "orCall": { "fr": "Ou appelez directement le cabinet", "ar": "أو اتصل مباشرة بالعيادة" },
+    "errors": {
+      "required": { "fr": "Merci de renseigner votre nom, votre téléphone et le service souhaité.", "ar": "يُرجى إدخال الاسم ورقم الهاتف والخدمة المطلوبة." },
+      "phone": { "fr": "Merci de vérifier le numéro de téléphone.", "ar": "يُرجى التحقق من رقم الهاتف." }
+    },
+    "success": {
+      "title": { "fr": "Votre demande est prête", "ar": "طلبك جاهز" },
+      "text": {
+        "fr": "Votre messagerie ou votre application WhatsApp s'ouvre avec le récapitulatif. Envoyez-le pour transmettre votre demande. Le cabinet vous contactera pour confirmer le créneau : aucun rendez-vous n'est validé tant que le cabinet ne vous a pas répondu.",
+        "ar": "سيُفتح تطبيق واتساب أو البريد الإلكتروني مع ملخص طلبك. أرسله لإتمام الطلب. ستتصل بك العيادة لتأكيد الموعد: لا يُعتبر أي موعد مؤكداً قبل ردّ العيادة."
+      }
+    },
+    "whatsappGreeting": { "fr": "Bonjour, je souhaite prendre rendez-vous au cabinet du Dr Chemam Zouhir.", "ar": "مرحباً، أرغب في حجز موعد بعيادة الدكتور شمام زهير." }
+  },
+  "faq": {
+    "eyebrow": { "fr": "Questions fréquentes", "ar": "أسئلة شائعة" },
+    "title": { "fr": "Avant votre visite", "ar": "قبل زيارتك" },
+    "items": [
+      {
+        "q": { "fr": "La demande en ligne est-elle un rendez-vous confirmé ?", "ar": "هل الطلب الإلكتروني موعد مؤكد؟" },
+        "a": { "fr": "Non. Il s'agit d'une demande : le cabinet vous contacte pour confirmer la date et l'heure.", "ar": "لا. إنه طلب موعد فقط: تتصل بك العيادة لتأكيد التاريخ والساعة." }
+      },
+      {
+        "q": { "fr": "Les traitements laser nécessitent-ils une consultation ?", "ar": "هل تتطلب علاجات الليزر استشارة؟" },
+        "a": { "fr": "Oui, une évaluation médicale préalable est nécessaire pour vérifier l'indication et écarter les contre-indications.", "ar": "نعم، التقييم الطبي المسبق ضروري للتحقق من المؤشر واستبعاد موانع الاستعمال." }
+      },
+      {
+        "q": { "fr": "Le cabinet reçoit-il les enfants ?", "ar": "هل تستقبل العيادة الأطفال؟" },
+        "a": { "fr": "Oui, la dermatologie pédiatrique fait partie des services proposés.", "ar": "نعم، طب جلد الأطفال ضمن الخدمات المقترحة." }
+      },
+      {
+        "q": { "fr": "Quelles langues sont parlées au cabinet ?", "ar": "ما اللغات المستعملة بالعيادة؟" },
+        "a": { "fr": "L'arabe et le français.", "ar": "العربية والفرنسية." }
+      },
+      {
+        "q": { "fr": "Quels sont les horaires d'ouverture ?", "ar": "ما هي أوقات العمل؟" },
+        "a": { "fr": "Les horaires ne sont pas publiés en ligne. Merci d'appeler le cabinet pour connaître les jours et heures de consultation.", "ar": "أوقات العمل غير منشورة على الإنترنت. يُرجى الاتصال بالعيادة لمعرفة أيام وساعات الاستشارة." }
+      }
+    ]
+  },
+  "contactSection": {
+    "eyebrow": { "fr": "Contact & accès", "ar": "التواصل والوصول" },
+    "title": { "fr": "Nous trouver à Guelma", "ar": "تجدوننا بقالمة" },
+    "intro": {
+      "fr": "Le cabinet se situe sur le Boulevard Souidani Boudjemaa, à Guelma. Pour toute question, appelez-nous ou écrivez-nous.",
+      "ar": "تقع العيادة بشارع سويداني بوجمعة بقالمة. لأي استفسار، اتصلوا بنا أو راسلونا."
+    },
+    "addressLabel": { "fr": "Adresse", "ar": "العنوان" },
+    "phonesLabel": { "fr": "Téléphones", "ar": "أرقام الهاتف" },
+    "landlineLabel": { "fr": "Fixe", "ar": "الهاتف الثابت" },
+    "emailLabel": { "fr": "E-mail", "ar": "البريد الإلكتروني" },
+    "socialLabel": { "fr": "Réseaux sociaux", "ar": "شبكات التواصل" },
+    "primaryTag": { "fr": "Principal", "ar": "الرئيسي" },
+    "directions": { "fr": "Ouvrir dans Google Maps", "ar": "افتح في خرائط جوجل" },
+    "mapTitle": { "fr": "Carte — Boulevard Souidani Boudjemaa, Guelma", "ar": "الخريطة — شارع سويداني بوجمعة، قالمة" }
+  },
+  "footer": {
+    "about": {
+      "fr": "Cabinet du Dr. Chemam Zouhir, dermatologue-vénéréologue à Guelma : dermatologie médicale, technologies laser et dermatologie esthétique.",
+      "ar": "عيادة الدكتور شمام زهير، طبيب الأمراض الجلدية والتناسلية بقالمة: طب الجلد الطبي، تقنيات الليزر وطب الجلد التجميلي."
+    },
+    "linksTitle": { "fr": "Navigation", "ar": "التنقل" },
+    "contactTitle": { "fr": "Contact", "ar": "التواصل" },
+    "disclaimerTitle": { "fr": "Information médicale", "ar": "معلومة طبية" },
+    "disclaimer": {
+      "fr": "Les informations de ce site sont fournies à titre général et ne remplacent pas une consultation médicale. Les résultats des traitements varient d'une personne à l'autre et ne sont jamais garantis.",
+      "ar": "المعلومات الواردة في هذا الموقع عامة ولا تعوّض الاستشارة الطبية. تختلف نتائج العلاجات من شخص لآخر ولا يمكن ضمانها."
+    },
+    "mediaNote": {
+      "fr": "Le logo est celui du cabinet. Les photographies de ce site sont des images d'illustration et ne représentent pas le cabinet.",
+      "ar": "الشعار هو شعار العيادة. أما صور الموقع فهي صور توضيحية ولا تمثل العيادة."
+    },
+    "rights": { "fr": "Tous droits réservés.", "ar": "جميع الحقوق محفوظة." }
+  }
+}
