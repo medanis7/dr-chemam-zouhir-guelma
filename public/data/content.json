@@ -84,8 +84,8 @@
     },
     "image": "images/stock/consultation.jpg",
     "imageAlt": {
-      "fr": "Illustration d'une consultation médicale dans un cabinet",
-      "ar": "صورة توضيحية لاستشارة طبية داخل عيادة"
+      "fr": "Illustration d'un médecin dans un cabinet médical",
+      "ar": "صورة توضيحية لطبيب داخل عيادة طبية"
     },
     "floatTitle": { "fr": "Prendre rendez-vous", "ar": "احجز موعداً" },
     "floatText": { "fr": "Par téléphone, WhatsApp ou formulaire en ligne", "ar": "عبر الهاتف أو واتساب أو النموذج الإلكتروني" }

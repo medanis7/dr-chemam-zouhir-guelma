@@ -61,7 +61,7 @@ phone_whatsapp: +213657872425
 | File | Tag | Source | Notes |
 |---|---|---|---|
 | `public/images/client/logo.png` | **[REAL]** | Fichier client fourni (`profile.png`, logo officiel du cabinet) | Utilisé tel quel (proportions, couleurs, typographie inchangées) dans l'en-tête, la section « À propos » et le pied de page. |
-| `public/images/stock/consultation.jpg` | **[GENERIC_STOCK]** | Unsplash `iyeUwItlIPk` — Vitaly Gariev, https://unsplash.com/photos/doctor-consults-with-patient-in-medical-office-iyeUwItlIPk | Illustration du hero (médecin femme différent du Dr Chemam, mention « Photo d'illustration »). |
+| `public/images/stock/consultation.jpg` | **[GENERIC_STOCK]** | Unsplash `JJEOuvnY1Tw` — Vitaly Gariev, https://unsplash.com/photos/doctor-wearing-a-stethoscope-sits-at-a-desk-JJEOuvnY1Tw | Illustration du hero (correspond au profil du Dr Chemam : médecin homme à lunettes en blouse blanche dans son cabinet ; ne le représente pas, mention « Photo d'illustration »). |
 | `public/images/stock/laser-treatment.jpg` | **[GENERIC_STOCK]** | Unsplash `cZQetI50v7Q` — Sum Sum, https://unsplash.com/photos/technician-performing-laser-treatment-on-a-clients-arm-cZQetI50v7Q | Illustration épilation laser. |
 | `public/images/stock/laser-device.jpg` | **[GENERIC_STOCK]** | Unsplash `5IhxmNLK9dE` — Sam Moghadam, https://unsplash.com/photos/white-and-gold-stand-on-white-table-5IhxmNLK9dE | Illustration laser CO2. |
 | `public/images/stock/tattoo-removal.jpg` | **[GENERIC_STOCK]** | Unsplash `kppyUThcnmE` — Chu CHU, https://unsplash.com/photos/man-with-fully-tattooed-arms-against-black-background-kppyUThcnmE | Illustration détatouage au laser. |
